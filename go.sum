@@ -1,0 +1,4 @@
+github.com/lib/pq v1.10.9 h1:YXG7RB+JIjhP29X+OtkiDnYaXQwpS4JEWq7dtCCRUEw=
+github.com/lib/pq v1.10.9/go.mod h1:AlVN5x4E4T544tWzH6hKfbfQvm3HdbOxrmggDNAPY9o=
+github.com/sulirlinc/go-signature-sdk v1.0.10 h1:JwieZLCl+xpxgUMLNgiT8vW39zBeSpF5hgMUIB3c0QM=
+github.com/sulirlinc/go-signature-sdk v1.0.10/go.mod h1:ExfGAqVpZpG1ChGhvwv3lj4q6qYgfFfQl7GJYEEuE9o=
